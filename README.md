@@ -2,7 +2,7 @@
 
 ## About
 
-I am a Geologist and Geospatial Data Science professional with approximately five years of industry experience in geology, GIS, and mineral resources at Freeport-McMoRan. I hold a Bachelor of Science in Geology from the University of Lagos and a Master of Science in Geoscience from Georgia State University, and I am pursuing graduate studies in Geospatial Data Science at the University of Arizona.
+I am a Geoscientist and Geospatial Data Science professional with approximately five years of industry experience in geology, GIS, and mineral exploration at Freeport-McMoRan. I hold a Bachelor of Science in Geology from the University of Lagos and a Master of Science in Geoscience from Georgia State University, and I am pursuing graduate studies in Geospatial Data Science at the University of Arizona.
 
 My professional interests include spatial data science, mineral exploration, geospatial intelligence, spatial database management, remote sensing, and the development of open-source GIS applications that support data-driven decision-making.
 
