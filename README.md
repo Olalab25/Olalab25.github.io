@@ -1,4 +1,4 @@
-# Assignment 1: GitHub Repository Management
+# GitHub Repository Management
 
 **Student:** Ibrahim Oladeni
 
